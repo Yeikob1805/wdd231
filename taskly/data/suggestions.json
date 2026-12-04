@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "title": "Organize Your Room",
+        "category": "Personal",
+        "description": "Take some time to clean your room and put everything back in its place.",
+        "time": "30 minutes",
+        "benefit": "A clean space can make it easier to focus."
+    },
+    {
+        "id": 2,
+        "title": "Review Your Class Notes",
+        "category": "School",
+        "description": "Go over your notes and check the topics you still need to understand.",
+        "time": "30 minutes",
+        "benefit": "Helps you remember important information."
+    },
+    {
+        "id": 3,
+        "title": "Plan Your Workday",
+        "category": "Work",
+        "description": "Write down what you need to finish today and decide what to do first.",
+        "time": "10 minutes",
+        "benefit": "Helps you stay focused during the day."
+    },
+    {
+        "id": 4,
+        "title": "Set Personal Goals",
+        "category": "Personal",
+        "description": "Think about a few things you want to accomplish this month and write them down.",
+        "time": "15 minutes",
+        "benefit": "Gives you something clear to work toward."
+    },
+    {
+        "id": 5,
+        "title": "Organize Your Assignments",
+        "category": "School",
+        "description": "Check your pending assignments and write down when each one is due.",
+        "time": "15 minutes",
+        "benefit": "Makes it easier to keep track of your schoolwork."
+    },
+    {
+        "id": 6,
+        "title": "Take a Productivity Break",
+        "category": "Work",
+        "description": "Step away from your computer for a few minutes before getting back to work.",
+        "time": "10 minutes",
+        "benefit": "Gives your mind a chance to rest."
+    },
+    {
+        "id": 7,
+        "title": "Plan Your Weekly Budget",
+        "category": "Personal",
+        "description": "Check how much money you have and write down what you need to spend.",
+        "time": "20 minutes",
+        "benefit": "Helps you avoid spending more than planned."
+    },
+    {
+        "id": 8,
+        "title": "Practice a New Skill",
+        "category": "School",
+        "description": "Spend some time practicing something new, like coding or another subject you are learning.",
+        "time": "45 minutes",
+        "benefit": "Helps you improve little by little."
+    },
+    {
+        "id": 9,
+        "title": "Check Your Deadlines",
+        "category": "Work",
+        "description": "Look at your upcoming projects and make sure you know when they need to be finished.",
+        "time": "10 minutes",
+        "benefit": "Helps you avoid last-minute work."
+    },
+    {
+        "id": 10,
+        "title": "Plan Your Meals",
+        "category": "Personal",
+        "description": "Decide what you are going to eat over the next few days.",
+        "time": "20 minutes",
+        "benefit": "Makes your daily routine easier to manage."
+    },
+    {
+        "id": 11,
+        "title": "Prepare for an Exam",
+        "category": "School",
+        "description": "Choose the topics you need to study and set aside some time for each one.",
+        "time": "40 minutes",
+        "benefit": "Helps you prepare without rushing."
+    },
+    {
+        "id": 12,
+        "title": "Organize Digital Files",
+        "category": "Work",
+        "description": "Go through your folders and move your documents into the right places.",
+        "time": "25 minutes",
+        "benefit": "Makes it easier to find your files later."
+    },
+    {
+        "id": 13,
+        "title": "Review Your Progress",
+        "category": "Personal",
+        "description": "Look back at what you finished this week and think about what is still pending.",
+        "time": "15 minutes",
+        "benefit": "Helps you see what you have accomplished."
+    },
+    {
+        "id": 14,
+        "title": "Plan Your Study Week",
+        "category": "School",
+        "description": "Write down your classes, assignments, and study time for the coming week.",
+        "time": "20 minutes",
+        "benefit": "Helps you balance your study time."
+    },
+    {
+        "id": 15,
+        "title": "Organize Your Workspace",
+        "category": "Work",
+        "description": "Clear your desk and keep only the things you need for your current work.",
+        "time": "15 minutes",
+        "benefit": "Makes your workspace more comfortable."
+    }
+]
