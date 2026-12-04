@@ -1,33 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Manage your tasks, organize your priorities, and track your progress with Taskly.">
     <meta name="author" content="Yeikob Valverde">
-    <title>Tasks | Taskly</title>
+    <title>Taskly | Tasks</title>
+
+    <meta property="og:title" content="Taskly | My Tasks">
+    <meta property="og:description" content="Manage your daily tasks, organize your priorities, and check your progress with Taskly.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/images/hero.jpg">
+    <meta property="og:url" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/tasks.html">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/large.css">
+
     <script src="scripts/main.js" defer></script>
     <script type="module" src="scripts/tasks.js"></script>
 </head>
 <body>
     <header>
-        <h1>Taskly</h1>
-        <button id="menu" aria-label="Open navigation menu"></button>
-        <nav class="navigation">
+        <p class="site-name">Taskly</p>
+        <button id="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"></button>
+
+        <nav class="navigation" id="primary-navigation">
             <a href="index.html">Home</a>
-            <a href="tasks.html" class="active">Tasks</a>
+            <a href="tasks.html" class="active" aria-current="page">Tasks</a>
             <a href="about.html">About</a>
         </nav>
     </header>
 
     <main>
         <section class="page-intro">
-            <h2>My Tasks</h2>
+            <h1>My Tasks</h1>
             <p>Manage your daily activities, stay organized, and keep track of your progress.</p>
         </section>
 
@@ -150,8 +162,9 @@
     </main>
 
     <footer>
-        <p>© | Yeikob Valverde | Peru</p>
-        <a href="references.html">References</a>
+        <p>&copy; <span id="currentyear"></span> | Yeikob Valverde | Peru</p>
+        <p id="lastModified"></p>
+        <a href="attributions.html">Attributions</a>
     </footer>
 </body>
 </html>
