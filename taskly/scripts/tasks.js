@@ -1,3 +1,5 @@
+import {loadTasks,saveTasks} from "./storage.js";
+
 const taskForm=document.querySelector("#taskForm");
 const title=document.querySelector("#taskName");
 const category=document.querySelector("#category");

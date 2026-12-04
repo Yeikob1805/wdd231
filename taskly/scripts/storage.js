@@ -1,10 +1,8 @@
-const STORAGE_KEY="tasklyTasks";
-
-function saveTasks(tasks){
+export function saveTasks(tasks){
     localStorage.setItem(STORAGE_KEY,JSON.stringify(tasks));
 }
 
-function loadTasks(){
+export function loadTasks(){
     const savedTasks=localStorage.getItem(STORAGE_KEY);
 
     if(!savedTasks){
@@ -19,6 +17,6 @@ function loadTasks(){
     }
 }
 
-function clearTasks(){
+export function clearTasks(){
     localStorage.removeItem(STORAGE_KEY);
 }
